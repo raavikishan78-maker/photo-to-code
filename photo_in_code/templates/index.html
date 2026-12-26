@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ravikishan</title>
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+<script src="../static/script.js"></script>
+<body>
+
+    <nav>
+        <h2>ASCII STUDIO</h2>
+        <span>Creative Tools / 01</span>
+    </nav>
+
+    <header>
+        <p class="tagline">THE ART OF CHARACTERS</p>
+        <h1>Beyond Pixels.<br>
+            <span>Into ASCII.</span>
+        </h1>
+        <p>Transform ordinary media into extraordinary character art.</p>
+    </header>
+
+    <form action="/convert" method="POST" enctype="multipart/form-data">
+
+        <div class="options">
+
+            <label class="option">
+                <input type="radio" name="mode" value="bw_image" checked>
+                <h3>Monochrome Image</h3>
+                <p>Classic ASCII art</p>
+            </label>
+
+            <label class="option">
+                <input type="radio" name="mode" value="color_image">
+                <h3>Colour Image</h3>
+                <p>Every pixel in colour</p>
+            </label>
+
+            <label class="option">
+                <input type="radio" name="mode" value="bw_video">
+                <h3>Monochrome Video</h3>
+                <p>Motion in characters</p>
+            </label>
+
+            <label class="option">
+                <input type="radio" name="mode" value="color_video">
+                <h3>Colour Video</h3>
+                <p>RGB motion art</p>
+            </label>
+
+        </div>
+
+        <div class="upload-box">
+            <h3>Upload your media</h3>
+            <p>JPG, PNG, MP4 | Maximum video: 30s</p>
+            <input type="file" name="file"
+                   accept="image/*,video/*" required>
+        </div>
+
+        <button type="submit">Generate ASCII Art</button>
+
+    </form>
+
+    <footer>
+        Designed for fun. Created by Ravikishan.
+    </footer>
+
+</body>
+</html>
